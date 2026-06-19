@@ -1,0 +1,20 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Compilación y empaquetado (PyInstaller, etc.)
+build/
+dist/
+output/
+*.spec
+
+# Archivos de credenciales reales
+credentials.txt
+*credentials_secret*
